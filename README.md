@@ -13,8 +13,8 @@ Usa **RapidOCR** (red neuronal, corre en la CPU): no hace falta instalar Tessera
 2. En la consola:
 
 ```
-git clone https://github.com/CataldiDonato/gta6.git
-cd gta6
+git clone https://github.com/CataldiDonato/code-watcher.git
+cd code-watcher
 python -m venv .venv
 .venv\Scripts\pip install -r requirements.txt
 ```
@@ -23,8 +23,8 @@ python -m venv .venv
 
 ```bash
 sudo apt install -y python3-venv python3-tk git xdotool
-git clone https://github.com/CataldiDonato/gta6.git
-cd gta6
+git clone https://github.com/CataldiDonato/code-watcher.git
+cd code-watcher
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 ```
